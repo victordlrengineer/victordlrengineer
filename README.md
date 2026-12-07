@@ -17,12 +17,12 @@
 
 QA Automation Engineer with **5 years of experience** designing, developing, and maintaining scalable automated testing solutions for web applications and APIs.
 
-- 🔹 Specialized in Web Automation using Selenium and Playwright.
-- 🔹 Experienced in API Testing with Postman and Rest Assured.
-- 🔹 Knowledge of CI/CD pipelines using Jenkins and GitHub.
-- 🔹 Experience leading QA initiatives and collaborating with international teams.
-- 🔹 Passionate about AI-driven testing and continuous improvement.
-- 🔹 Experienced working in Agile/Scrum environments.
+🔹 Specialized in Web Automation using Selenium and Playwright.
+🔹 Experienced in API Testing with Postman and Rest Assured.
+🔹 Knowledge of CI/CD pipelines using Jenkins and GitHub.
+🔹 Experience leading QA initiatives and collaborating with international teams.
+🔹 Passionate about AI-driven testing and continuous improvement.
+🔹 Experienced working in Agile/Scrum environments.
 
 ## 🛠️ Technical Skills
 
@@ -61,3 +61,14 @@ QA Automation Engineer with **5 years of experience** designing, developing, and
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest"/>
   <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
 </p>
+
+
+### 🚀 Backend Development
+
+<p align="left">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+</p>
+
