@@ -1,3 +1,28 @@
+<h1 align="center">Hi, I'm Victor Del Rio 👋</h1>
+
+<h3 align="center">QA Automation Engineer | Test Automation | API Testing</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/victorhugodelrio/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:victordlr.engineer@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+QA Automation Engineer with **5 years of experience** designing, developing, and maintaining scalable automated testing solutions for web applications and APIs.
+
+- 🔹 Specialized in Web Automation using Selenium and Playwright.
+- 🔹 Experienced in API Testing with Postman and Rest Assured.
+- 🔹 Knowledge of CI/CD pipelines using Jenkins and GitHub.
+- 🔹 Experience leading QA initiatives and collaborating with international teams.
+- 🔹 Passionate about AI-driven testing and continuous improvement.
+- 🔹 Experienced working in Agile/Scrum environments.
 
 ## 🛠️ Technical Skills
 
