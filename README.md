@@ -10,7 +10,7 @@
 ## Skills
 
 ### Programming Languages
-[![My Skills](https://skillicons.dev/icons?i=java,js,ts,html,css,python,mysql&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,js,ts,python,html,css,mysql&theme=light)](https://skillicons.dev)
 
 ### 🧪 Automation & Testing
 
