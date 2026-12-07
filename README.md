@@ -18,12 +18,12 @@
 
 QA Automation Engineer with **5 years of experience** designing, developing, and maintaining scalable automated testing solutions for web applications and APIs.
 
-- 🔹 Specialized in Web Automation using Selenium and Playwright.
-- 🔹 Experienced in API Testing with Postman and Rest Assured.
-- 🔹 Knowledge of CI/CD pipelines using Jenkins and GitHub.
-- 🔹 Experience leading QA initiatives and collaborating with international teams.
-- 🔹 Passionate about AI-driven testing and continuous improvement.
-- 🔹 Experienced working in Agile/Scrum environments.
+🔹 Specialized in Web Automation using Selenium and Playwright.
+🔹 Experienced in API Testing with Postman and Rest Assured.
+🔹 Knowledge of CI/CD pipelines using Jenkins and GitHub.
+🔹 Experience leading QA initiatives and collaborating with international teams.
+🔹 Passionate about AI-driven testing and continuous improvement.
+🔹 Experienced working in Agile/Scrum environments.
 
 ---
 
