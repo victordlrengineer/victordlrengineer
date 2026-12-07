@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello, I'm Victor Del Rio
 
-<!--
-**victordlrengineer/victordlrengineer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## QA Automation Engineer
 
-Here are some ideas to get you started:
+5 years of experience architecting, developing, and maintaining scalable automated test solutions for web applications and APIs. Strong expertise in Playwright, Selenium, API testing (Postman, Rest Assured), and CI/CD integration with Jenkins and GitHub. Proven track record of leading automation initiatives, leveraging AI tools to optimize QA processes, and collaborating with distributed international teams across Agile/Scrum environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Linkedin](https://www.linkedin.com/in/victorhugodelrio/) | [Email](victordlr.engineer@gmail.com)
+
+
+## Skills
+### Programing
+[![My Skills](https://skillicons.dev/icons?i=java,js,ts,html,css,python,mysql&theme=light)](https://skillicons.dev)
+
+## 🧪 Automation & Testing
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium"/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
+</p>
